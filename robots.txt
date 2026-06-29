@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://baptiste-mace.github.io/sitemap.xml
